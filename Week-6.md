@@ -16,4 +16,5 @@ ctrl+d 向下移動
 ctrl+r 向右移動
 
 ctrl+l 向左移動
+
 ctrl+i 新增內容
