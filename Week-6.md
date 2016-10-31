@@ -10,7 +10,10 @@ mkdir+名稱=建立子目錄
 
 LEO:
 ctrl+u 向上移動
+
 ctrl+d 向下移動
+
 ctrl+r 向右移動
+
 ctrl+l 向左移動
 ctrl+i 新增內容
