@@ -65,4 +65,4 @@ document["id_name"] 如何使用
 
 document[].bind() 如何讓滑鼠 click 執行 brython 函式?
 
-<= 在 Brython 程式中的用法 https://vimeo.com/196234529
+<= 在 Brython 程式中的用法
